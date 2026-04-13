@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+pillow
+sphinx
+sphinx-rtd-theme
+sphinx-autodoc-typehints
